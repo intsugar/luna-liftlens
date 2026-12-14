@@ -5,9 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>LiftLens · workout video analysis</title>
   <meta name="description" content="Upload a lifting video and get rep-by-rep range of motion, tempo, time under tension, speed and coaching notes. Runs entirely on your device.">
-  <meta name="theme-color" content="#0d0d10">
+  <meta name="theme-color" content="#2c313d">
   <link rel="icon" type="image/png" href="logo.png">
   <link rel="apple-touch-icon" href="logo.png">
+  <!-- Luna.Fitness brand fonts (Barlow Condensed for headlines, IBM Plex Sans for text), from jsDelivr -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5.3.1/600.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5.3.1/700.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5.3.1/400.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5.3.1/500.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5.3.1/600.css">
   <link rel="stylesheet" href="app.css?v=28">
 </head>
 <body>
@@ -52,7 +58,7 @@
           <label>Load
             <div class="row"><input id="load" type="number" min="0" step="0.5" placeholder="0"><select id="unit"><option>lb</option><option>kg</option></select></div>
           </label>
-          <label id="ecc-wrap">Lowering target (s)
+          <label id="ecc-wrap">Lowering goal (s)
             <input id="ecc" type="number" min="0.5" max="8" step="0.5" value="2.5">
           </label>
         </div>

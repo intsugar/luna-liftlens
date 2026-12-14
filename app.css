@@ -177,3 +177,60 @@ html { scroll-behavior: smooth; }
 .grid-form .row select { width: 58px; padding: 0 6px; }
 .grid-form input[type=date] { padding-right: 6px; }
 .grid-form .field-label { font-size: 13px; }
+
+
+/* ===================== Luna.Fitness theme (dark) =====================
+   Tokens from the Luna.Fitness design system: surface / surface-raised / ink / line, charcoal bands for header and
+   footer, one gold accent (the main action), Barlow Condensed uppercase headlines, IBM Plex Sans text,
+   2px radius on buttons and inputs, 8px on cards, no shadows. */
+:root {
+  --surface: #16181f; --surface-raised: #1f232c; --ink: #f2f0ea; --ink-muted: #a3a8b3; --hair: #343946;
+  --charcoal: #2c313d; --on-charcoal: #f2f0ea; --gold: #f0b52a; --on-gold: #1e212b; --gold-text: #f0b52a;
+  --bg: var(--surface); --panel: var(--surface-raised); --panel2: #272b35; --line: var(--hair); --fg: var(--ink); --muted: var(--ink-muted);
+  --r: 8px;
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --text: "IBM Plex Sans", system-ui, sans-serif;
+}
+html, body { font-family: var(--text); }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .5px; }
+h1 { font-size: 34px; line-height: 1; }
+h2 { font-size: 28px; line-height: 1.05; }
+h3 { font-size: 22px; line-height: 1.1; }
+a { color: var(--gold-text); }
+
+/* charcoal bands */
+.top { background: var(--charcoal); border-bottom: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.brand { font-family: var(--display); font-size: 24px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; color: var(--on-charcoal); }
+.tabs { background: transparent; border-radius: 2px; padding: 0; gap: 2px; }
+.tab { border-radius: 2px; font-family: var(--display); font-weight: 600; font-size: 17px; text-transform: uppercase; letter-spacing: 1px; color: var(--ink-muted); }
+.tab.on { background: var(--surface); color: var(--on-charcoal); }
+.foot { background: var(--charcoal); color: var(--on-charcoal); padding: 18px 16px 28px; margin-top: 12px; }
+.foot a { color: var(--gold-text); }
+
+/* surfaces: raised cards with a hairline, no shadows */
+.card { border-radius: var(--r); box-shadow: none; }
+.kpi { border-radius: var(--r); background: var(--surface); border: 1px solid var(--line); }
+.ex-menu { box-shadow: none; border-radius: var(--r); }
+
+/* controls: 2px radius */
+input, select, .ex-btn, .btn, .btn.dl, .drop, .seg, .seg button, .controls.thin select { border-radius: 2px; }
+.drop { border-color: var(--line); }
+.drop-icon { color: var(--ink-muted); }
+.btn.icon, .controls.thin .btn.icon { border-radius: 50%; }
+.ex-opt { border-radius: 2px; }
+.ex-opt.on { background: rgba(240,181,42,.12); color: var(--gold-text); }
+.ex-btn[aria-expanded="true"] { border-color: var(--gold); }
+input:focus, select:focus, .ex-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
+
+/* the one gold accent per view: the main action */
+.btn.primary { background: var(--gold); border-color: var(--gold); color: var(--on-gold); font-family: var(--display); font-weight: 700;
+  font-size: 20px; text-transform: uppercase; letter-spacing: 1px; border-radius: 2px; }
+
+/* labels: 12px uppercase */
+.field-label, .grid-form label, .eyebrow, .score-label, .ex-group { font-size: 12px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; }
+.grid-form label input, .grid-form label select { text-transform: none; letter-spacing: 0; font-weight: 400; }
+.score-label { color: var(--ink); }
+
+/* toggles and checks pick up the accent */
+.toggle input, input[type=checkbox], input[type=range] { accent-color: var(--gold); }
+.seg button.on { background: var(--surface-raised); }
